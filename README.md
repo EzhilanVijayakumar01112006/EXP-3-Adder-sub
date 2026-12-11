@@ -146,6 +146,10 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 <img width="1192" height="620" alt="output" src="https://github.com/user-attachments/assets/6f39155a-73b1-4055-a7ae-b27b03bfbccd" />
 <img width="1787" height="945" alt="half_sub_waveform" src="https://github.com/user-attachments/assets/8785a186-9012-426d-8d9c-cbe3846e329f" />
 <img width="1852" height="927" alt="half_add_waveform" src="https://github.com/user-attachments/assets/fa5f2aa9-bf99-4ae6-9092-e498657ed58a" />
+# HARDWARE OUTPUT
+<img width="1200" height="1600" alt="HALF SUBRACTOR" src="https://github.com/user-attachments/assets/e478d059-c293-4806-a565-49e7fe17d9e6" />
+<img width="1600" height="1200" alt="HALF ADDER" src="https://github.com/user-attachments/assets/74f04d7f-4edb-4845-8752-9785d3d662c8" />
+
 
 
 
